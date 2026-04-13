@@ -1,0 +1,14 @@
+### GET request to example server
+GET http://localhost:8080
+
+###
+GET http://localhost:8080/software-enginner/v1/list
+
+###
+POST http://localhost:8080/software-enginner/v1
+Content-Type: application/json
+
+{
+  "name": "ravi",
+  "techStack": "neet"
+}
